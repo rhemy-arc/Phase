@@ -1,5 +1,4 @@
 # Secrets (JWT Pinata, etc.)
-.env.local
 .env*.local
 scripts/.env
 scripts/.env.*
@@ -27,3 +26,4 @@ contracts/**/target/
 
 # Generated files
 public/.well-known/stellar.toml
+config.bat
